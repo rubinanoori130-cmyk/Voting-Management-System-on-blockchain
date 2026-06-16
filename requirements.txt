@@ -1,0 +1,3 @@
+# No third-party dependencies required.
+# The project uses only Python standard library modules:
+#   hashlib, json, time, dataclasses, typing
